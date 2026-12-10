@@ -1,0 +1,4 @@
+body { margin: 0; background: #0a0f16; display: flex; justify-content: center; }
+main { padding: 0; }
+canvas { display: block; background: #0d141f; }
+.hint { color: #8fa6bd; font: 15px ui-monospace, Menlo, Consolas, monospace; text-align: center; margin: 6px 0 0; }
